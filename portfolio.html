@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokesh Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Lokesh</div>
+    <a href="#home"><i class="fas fa-home"></i> Home</a>
+    <a href="#about"><i class="fas fa-user"></i> About</a>
+    <a href="#skills"><i class="fas fa-code"></i> Skills</a>
+    <a href="#projects"><i class="fas fa-briefcase"></i> Projects</a>
+  </nav>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Hi, I'm Lokesh Padakandla 👋</h1>
+    <p>Aspiring Software Engineer | Web Developer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m an enthusiastic learner with a strong interest in <strong>Web Development</strong> and <strong>Java Programming</strong>.
+      I enjoy building projects that help me improve my coding and problem-solving skills.
+    </p>
+    <p>
+      I’ve worked on projects like a <em>Mini Banking System in Java</em> and a <em>Daily Quote Generator</em>.
+      I’m curious to explore new technologies and grow step by step as a developer. 🚀
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java</li>
+      <li>HTML, CSS, JavaScript</li>
+      <li>SQL</li>
+      <li>DSA (Striver A2Z)</li>
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+
+  <!-- ✅ Simple Calculator -->
+  <div class="project-card" onclick="window.open('https://lokeshpadakandla.github.io/Simple-Calculator/', '_blank')">
+    <h3>Simple Calculator</h3>
+    <p>A calculator for performing basic arithmetic operations using HTML, CSS, and JavaScript.</p>
+  </div>
+
+  <!-- ✅ Daily Quotes Generator -->
+  <div class="project-card" onclick="window.open('https://lokeshpadakandla.github.io/daily-quotes-generator/', '_blank')">
+    <h3>Daily Quotes Generator</h3>
+    <p>Generates random motivational quotes each time you click — built using JavaScript DOM manipulation.</p>
+  </div>
+
+  <!-- ✅ To-Do App with Login -->
+  <div class="project-card" onclick="window.open('https://lokeshpadakandla.github.io/Task2-todo-app-login/', '_blank')">
+    <h3>To-Do App (with Login)</h3>
+    <p>A task manager web app with login and local storage support — created using HTML, CSS, and JavaScript.</p>
+  </div>
+</section>
+  </section>
+  <section id="education" class="section">
+  <h2>Education</h2>
+  <div class="education-container">
+    <div class="education-card">
+      <h3>Bachelor of Technology (B.Tech)</h3>
+      <p><strong>Electronics and Communication Engineering (ECE)</strong></p>
+      <p>Jawaharlal Nehru Technological University (JNTU)</p>
+      <p>2022 - 2026</p>
+    </div>
+
+    <div class="education-card">
+      <h3>Intermediate (12th)</h3>
+      <p><strong>ROAS Junior College</strong></p>
+      <p>Board of Intermediate Education, Andhra Pradesh</p>
+      <p>Completed in 2022</p>
+    </div>
+
+    <div class="education-card">
+      <h3>Secondary School (10th)</h3>
+      <p><strong>AP Model School</strong></p>
+      <p>Board of Secondary Education, Andhra Pradesh</p>
+      <p>Completed in 2020</p>
+    </div>
+  </div>
+</section>
+
+ <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p class="contact-text">Want to get in touch? Click below 👇</p>
+    <button class="contact-btn" onclick="openForm()">Open Contact Form</button>
+  </section>
+
+  <!-- Contact Form Modal -->
+  <div id="contactForm" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeForm()">&times;</span>
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="msg">Your Message</label>
+        <textarea id="msg" placeholder="Write your message..." required></textarea>
+
+        <input type="submit" value="Send Message">
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Lokesh Padakandla | Built with ❤️ in India</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

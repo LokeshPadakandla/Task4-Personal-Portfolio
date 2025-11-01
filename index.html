@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lokesh Projects Dashboard</title>
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #111, #222);
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: #111;
+      padding: 30px 10px;
+      border-bottom: 3px solid gold;
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    }
+
+    header h1 {
+      font-size: 1.9rem;
+      color: gold;
+    }
+
+    header p {
+      color: #ccc;
+      margin-top: 8px;
+      font-size: 1rem;
+    }
+
+    /* ===== PROJECT BOXES SECTION ===== */
+    .project-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      padding: 50px 20px;
+    }
+
+    .project-box {
+      background: rgba(255, 255, 255, 0.1);
+      border: 2px solid rgba(255, 215, 0, 0.4);
+      border-radius: 15px;
+      width: 280px;
+      padding: 40px 25px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      animation: fadeIn 1.5s ease;
+    }
+
+    .project-box:hover {
+      transform: scale(1.05);
+      border-color: gold;
+      box-shadow: 0 0 20px gold;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .project-box h2 {
+      color: gold;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .project-box p {
+      color: #eee;
+      font-size: 0.95rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #111;
+      color: #aaa;
+      padding: 15px;
+      border-top: 3px solid gold;
+      font-size: 0.9rem;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .project-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 10px;
+      }
+
+      .project-box {
+        width: 90%;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>Lokesh Project Dashboard</h1>
+    <p>Click any box to explore projects 🚀</p>
+  </header>
+
+  <!-- ===== PROJECT BOXES ===== -->
+  <section class="project-container">
+
+    <div class="project-box" onclick="window.location.href='portfolio.html'">
+      <h2>Portfolio Website</h2>
+      <p>Showcase your skills and achievements</p>
+    </div>
+
+    <div class="project-box" onclick="window.location.href='todo.html'">
+      <h2>To-Do / Notes App</h2>
+      <p>Save and manage your daily tasks easily</p>
+    </div>
+
+    <div class="project-box" onclick="window.location.href='listing.html'">
+      <h2>Product Listing Page</h2>
+      <p>Filter, sort and view interactive products</p>
+    </div>
+
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Lokesh Padakandla | Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+</body>
+</html>
